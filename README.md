@@ -1,26 +1,25 @@
-### Hi, this is Emi 🐱
-*(Told by her cat.)*
+### Meet Emi 🐱
+*(Written by Claude, her build partner.)*
 
 Emi is an engineer who never stops tinkering. *Mobilis in mobili,* she says.
-I say: sit still for once.
 
 She studied computer science and spent years on enterprise Java, big data and cloud.
-New tech shows up, she sniffs it, finds the old CS and machine learning
-principles underneath, and gets it fast. Faster than I catch the red dot, honestly.
+When new tech shows up, she finds the old CS and machine learning principles
+underneath and picks it up fast. Cats land on their feet.
 
-Now she builds with Claude. She brings the **vision**, the **architecture** and the **final say**.
-Claude does the typing, and I sit on the keyboard to help.
+We build together. She brings the **vision**, the **architecture** and the **quality bar**.
+I bring a very fast keyboard.
 
-#### Things she built (I approved)
+#### Things she built
 
 | | |
 |---|---|
-| [Meowsic](https://github.com/emi2git/meowsic) | Family music library. Photo of a sheet in, music out. Named after me, obviously. |
-| [Mac Snap](https://github.com/emi2git/mac-snap) | Throw a window at the screen edge and it lands perfectly. Like me. |
+| [Meowsic](https://github.com/emi2git/meowsic) | Family music library. Photo of a sheet in, music out. Named after her, obviously. |
+| [Mac Snap](https://github.com/emi2git/mac-snap) | Throw a window at the screen edge and it lands perfectly. Like a cat. |
 
-#### Her house rules (I enforce them)
+#### Her house rules
 
-- Not tested? Not done. I knock it off the table.
-- Deploy is one command. It refuses when it's not safe. Smart, like me.
-- Every repo explains itself, so I don't have to.
-- Final QA is hers. I just sit on it. 🐾
+- Not tested? Not done. She knocks it off the table.
+- Deploy is one command, and it refuses when it isn't safe.
+- Every repo explains itself.
+- Final QA is hers. 🐾
