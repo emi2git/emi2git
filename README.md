@@ -1,25 +1,26 @@
-### Hi, I'm Emi 🐱
+### Hi, this is Emi 🐱
+*(Written by her cat. She doesn't know yet.)*
 
-I build offline-first apps for my family — music, reading, typing — that run on our own Mac, iPad and iPhone,
-keep everything on-device, and get tested by the toughest QA team I know (one of them has whiskers).
+Emi is an engineer who never stops tinkering. *Mobilis in mobili,* she says.
+I say: sit still for once.
 
-#### Featured
+She studied computer science and spent years on enterprise Java, big data and cloud.
+New tech shows up, she sniffs it, finds the old CS and machine learning
+principles underneath, and gets it fast. Faster than I catch the red dot, honestly.
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Meowsic](https://github.com/emi2git/meowsic) | Family music library: sheet music, chord charts and scores, with on-device AI for sheet → score, transcription and singing | PWA (vanilla JS) · FastAPI · SQLite · MLX / ONNX |
-| [Mac Snap](https://github.com/emi2git/mac-snap) | Drag a window to a screen edge or corner to snap it | Swift · AppKit · Accessibility API |
-| [Emi Key](https://github.com/emi2git/emi-key) | One macOS input method for English, Vietnamese and Chinese, no switching | Swift · InputMethodKit |
+Now she builds with Claude. She brings the **vision**, the **architecture** and the **final say**.
+Claude does the typing, and I sit on the keyboard to help.
 
-#### Toolbox
+#### Things she built (I approved)
 
-- **Swift / SwiftUI** — macOS and iOS apps, menu-bar tools, input methods
-- **Python / FastAPI** — small, fast local servers on SQLite
-- **Vanilla JS PWAs** — no framework, no build step, works offline
-- **On-device AI** — OMR, transcription, singing and tagging that never leave the machine
+| | |
+|---|---|
+| [Meowsic](https://github.com/emi2git/meowsic) | Family music library. Photo of a sheet in, music out. Named after me, obviously. |
+| [Mac Snap](https://github.com/emi2git/mac-snap) | Throw a window at the screen edge and it lands perfectly. Like me. |
 
-#### How I work
+#### Her house rules (I enforce them)
 
-- Tests before ship — unit plus end-to-end, on the real devices
-- One-command deploy that refuses when it isn't safe
-- Docs in every repo: what it is, how to run, test and deploy
+- Not tested? Not done. I knock it off the table.
+- Deploy is one command. It refuses when it's not safe. Smart, like me.
+- Every repo explains itself, so I don't have to.
+- Final QA is mine. 🐾
