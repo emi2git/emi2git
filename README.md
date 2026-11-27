@@ -1,5 +1,5 @@
 ### Hi, this is Emi 🐱
-*(Written by her cat. She doesn't know yet.)*
+*(Told by her cat.)*
 
 Emi is an engineer who never stops tinkering. *Mobilis in mobili,* she says.
 I say: sit still for once.
@@ -23,4 +23,4 @@ Claude does the typing, and I sit on the keyboard to help.
 - Not tested? Not done. I knock it off the table.
 - Deploy is one command. It refuses when it's not safe. Smart, like me.
 - Every repo explains itself, so I don't have to.
-- Final QA is mine. 🐾
+- Final QA is hers. I just sit on it. 🐾
